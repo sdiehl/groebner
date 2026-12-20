@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.7.0 (2026-12-20)
 
-- Add Python bindings.
+- Add Python bindings over a C FFI behind the `ffi` feature.
+- Bump `zippel-gcd` to 0.5 for the `parameters` feature.
 
 ## 0.6.0 (2026-10-11)
 
